@@ -27,7 +27,7 @@ Feature: Gestión de productos en la API
       |karate.read('classpath:dataProducto/data.csv')|
 
 
-    @RegistroFail
+
   Scenario: CP001 - Registro de producto con precio negativo
     And path '/api/v1/product'
     And header Content-Type = 'application/json'

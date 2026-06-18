@@ -141,22 +141,7 @@ Esto dispara `ReporteTest` y genera los reportes en `target/karate-reports`.
 
 ---
 
-## 🏷️ Filtrar escenarios con tags (opcional)
-
-Si agregas tags en tus `.feature`:
-
-@registro
-Scenario: CP001 - Registro de producto
-
-Puedes ejecutar solo esos escenarios:
-
-"tags @registro"
-
----
-
-## ✅ Buenas prácticas
-
-- Usa nombres aleatorios (`utils.js`) para evitar conflictos en pruebas de creación.
-- Define escenarios separados para casos exitosos (`201 Created`) y casos de error (`409 Conflict`, `400 Bad Request`).
-- Mantén tu `karate-config.js` actualizado con los ambientes disponibles (`dev`, `cert`).
-- Centraliza la ejecución con `ReporteTest` para obtener reportes completos y ejecución paralela.
+## 🏷️ Filtrar escenarios con tags
+Si requiere ejecutar por escenarios, se utiliza los tag 
+Ejemplo:
+Results results = Runner.path("classpath:productos/producto-post").tags("@Registro")
