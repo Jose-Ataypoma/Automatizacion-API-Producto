@@ -1,0 +1,7 @@
+{
+  "nombre":"#(nombre)",
+  "precio": "#(precio)",
+  "imagen": "https://Guanabana120.jpg" ,
+  "stock": true,
+  "IdCategoria": 1
+}
