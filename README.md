@@ -76,7 +76,9 @@ Ambientes disponibles:
 
 ---
 
-## 📂 Estructura del proyecto
+## Estructura del proyecto
+
+```text
 
 ApiProducto/
 ├── pom.xml
@@ -102,7 +104,7 @@ ApiProducto/
 │       │   └── logback-test.xml
 └── target
 └── karate-reports
-
+```
 ---
 
 ## ▶️ Ejecución de pruebas
